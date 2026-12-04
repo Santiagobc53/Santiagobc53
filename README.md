@@ -1,68 +1,84 @@
-# 👋 Hola, soy Santiago
+# 👋 Hola, soy Santiago Barrera
 
-Tecnólogo Industrial en transición profesional hacia la tecnología. Me apasiona el aprendizaje práctico, el desarrollo con Python, el análisis de datos y los proyectos con impacto real.
+**Tecnólogo Industrial | Data Analyst en formación | SQL · Python · Google BigQuery**
+
+Actualmente desarrollo mi formación autónoma en análisis de datos, con un enfoque práctico en la extracción, transformación, interpretación y visualización de información para la toma de decisiones.
+
+Mi trayectoria como Tecnólogo Industrial, deportista y músico me ha permitido desarrollar disciplina, pensamiento analítico, constancia y capacidad de aprendizaje.
+
+## 🎯 Enfoque profesional
+
+- Análisis de datos y estadística aplicada.
+- Consultas SQL y procesamiento de datos en Google BigQuery.
+- Limpieza, transformación y exploración de datos con Python.
+- Visualización de información e indicadores de negocio.
+- Desarrollo de proyectos reproducibles y documentación técnica.
+
+## 🛠️ Tecnologías y herramientas
+
+**Conocimientos y experiencia práctica:**
+
+- SQL
+- Google BigQuery
+- Python
+- Jupyter Notebook
+- Git y GitHub
+- Visual Studio Code
+
+**Ruta de aprendizaje actual:**
+
+- SQL intermedio y avanzado.
+- Python, Pandas y NumPy.
+- Microsoft Excel y Google Sheets.
+- Power BI y Looker Studio.
+- Estadística aplicada y Business Intelligence.
+- Servicios de datos de Google Cloud.
+
+## 📊 Proyecto destacado
+
+### Análisis de transacciones de Bitcoin con SQL y Google BigQuery
+
+Proyecto de análisis de datos públicos reales de la red Bitcoin.
+
+- Análisis estadístico de la actividad diaria.
+- Identificación de transacciones de gran tamaño.
+- Transformación de unidades y métricas.
+- Validación histórica de más de 14,7 millones de transacciones.
+- Optimización de consultas y documentación técnica.
+
+🔗 [Consultar repositorio](https://github.com/Santiagobc53/bigquery_bitcoin-)
+
+## 🎓 Formación académica y complementaria
+
+**Formación académica**
+
+- Tecnología Industrial — Universidad de Santander (UDES).
+
+**Programas de especialización y formación técnica**
+
+- Python for Everybody — University of Michigan / Coursera.
+- Applied Machine Learning — Johns Hopkins University / Coursera.
+- Machine Learning on Google Cloud — Google Cloud / Coursera.
+- Introducción a la Ciencia de Datos — Santander Open Academy / IE University.
+- Bootcamp de Programación Básico (159 horas) — MinTIC.
+- Soporte de Tecnologías de la Información — Google / Coursera.
+
+## 🌱 Objetivo profesional
+
+Consolidar mis competencias como Data Analyst mediante proyectos con datos reales y preparar la certificación oficial Google Cloud Associate Data Practitioner.
+
+## 🤝 Contribución Open Source
+
+[Neural Network Tuning Projects — Pull Request #1](https://github.com/njimenez92/Neural-Network-Tuning-Proyects/pull/1)
+
+Contribución académica relacionada con la organización y documentación de notebooks en Python.
+
+## 📬 Contacto
+
+- [LinkedIn](https://www.linkedin.com/in/santiagobc53)
+- [GitHub](https://github.com/Santiagobc53)
 
 ---
 
-## 🌟 Primera contribución Open Source
-
-Contribuí al proyecto [`Neural-Network-Tuning-Proyects`](https://github.com/njimenez92/Neural-Network-Tuning-Proyects) mejorando un notebook de tuning de redes neuronales con Keras y GridSearchCV.
-
-- Añadí una introducción en Markdown explicando el objetivo del notebook  
-- Organicé y documenté código base en Python  
-- Agregué un nuevo notebook funcional y estructurado  
-- Creé mi primer Pull Request real  
-
-🔗 Pull Request: [#1 en el repositorio original](https://github.com/njimenez92/Neural-Network-Tuning-Proyects/pull/1)
-
----
-
-## 🗂️ Proyectos destacados
-
-🔹 [`bigquery_bitcoin-`](https://github.com/Santiagobc53/bigquery_bitcoin-)  
-Consultas reales en Google BigQuery usando datos de transacciones de Bitcoin. Incluye primeros análisis y estructura de datos SQL.
-
-🔹 [`mi-primer_python-`](https://github.com/Santiagobc53/mi-primer_python-)  
-Scripts de aprendizaje de Python: visualización de datos con Matplotlib y Plotly, estructuras básicas, automatización.
-
-🔹 [`mi-proyecto-web`](https://github.com/Santiagobc53/mi-proyecto-web)  
-Primer sitio web creado con HTML y CSS. Contiene diseño responsivo, formularios, y estructura clara de navegación.
-
-🔹 [`Python-Coursera-University-of-Michigan-`](https://github.com/Santiagobc53/Python-Coursera-University-of-Michigan-)  
-Ejercicios prácticos del curso de Python de la Universidad de Míchigan. Incluye archivos `.py` bien comentados y estructurados.
-
----
-
-## 🧰 Tecnologías y herramientas que uso
-
-- **Python** (pandas, matplotlib, plotly, scikit-learn)
-- **Jupyter Notebook** para análisis y visualización
-- **Git & GitHub** para control de versiones y colaboración
-- **Visual Studio Code** como entorno principal
-- **Google BigQuery** para consultas sobre grandes volúmenes de datos
-
----
-
-## 📚 Certificaciones
-
-- 🎓 Soporte de Tecnologías de la Información – Google / Coursera  
-  *(Redes, sistemas operativos, línea de comandos, atención técnica al usuario)*
-
-- 🎓 Python for Everybody – University of Michigan / Coursera  
-  *(Fundamentos de programación, estructuras de datos, archivos y visualización)*
-
----
-
-## 💡 Sobre mí
-
-Soy Tecnólogo Industrial en transición hacia la tecnología.  
-Me destaco por mi disciplina, capacidad de análisis y enfoque práctico.  
-Estoy desarrollando proyectos propios y contribuyendo a proyectos open source reales.
-
----
-
-📬 Puedes encontrarme también en:  
-🔗 [LinkedIn](https://www.linkedin.com/in/santiagobc53)  
-🔗 [GitHub](https://github.com/Santiagobc53)
-
+*Aprendizaje continuo, disciplina y análisis de datos orientado a resultados.*
 
